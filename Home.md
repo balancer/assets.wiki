@@ -1,1 +1,1 @@
-Welcome to the assets wiki!
+[New Token Whitelist](https://github.com/balancer-labs/assets/wiki/How-To)

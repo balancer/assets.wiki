@@ -1,4 +1,4 @@
-1. Clone git@github.com:balancer-labs/assets.git
+1. Clone assets repo
 2. Switch to refactor-for-multichain branch
 3. Create new branch
 4. Add token address to xxxxx_listed.json and xxxxx_vetted.json (xxxxx = arbitrum or polygon), address should match blockchain explorer case
